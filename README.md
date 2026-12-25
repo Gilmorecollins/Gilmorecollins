@@ -56,6 +56,6 @@
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Flutter, Dart, Java, TypeScript, JavaScript, Vue, Nuxt, HTML, CSS, Firebase, MongoDB, SQLite, Azure, Figma, Git, Linux" src="assets/stack-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=2">
+  <img alt="Flutter, Dart, Java, Kotlin, TypeScript, JavaScript, React, Vue, Nuxt, HTML, CSS, Firebase, MongoDB, SQLite, Azure, Cloudflare, Figma, Git, Linux" src="assets/stack-light.svg?v=2">
 </picture>
