@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="140" viewBox="0 0 420 140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="419" height="139" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <defs><clipPath id="tile"><rect x="24" y="24" width="48" height="48" rx="12"/></clipPath><linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11553D"/><stop offset="1" stop-color="#061A13"/></linearGradient></defs>
+  <g clip-path="url(#tile)">
+    <rect x="24" y="24" width="48" height="48" fill="url(#ground)"/>
+    <g transform="translate(24 24) scale(0.5)" fill="none">
+      <circle cx="48" cy="48" r="35" stroke="#D9B56C" stroke-opacity="0.6" stroke-width="1.3" stroke-dasharray="0.8 2.6"/>
+      <circle cx="48" cy="48" r="31" stroke="#D9B56C" stroke-opacity="0.35" stroke-width="1"/>
+      <path d="M31 69L48 27L65 69" stroke="#F4F1E8" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M38.5 55h19M41 61.5h14" stroke="#D9B56C" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x="24.5" y="24.5" width="47" height="47" rx="11.5" fill="none" stroke="#30363d"/>
+  <text x="92" y="44" font-size="18" font-weight="600" fill="#e6edf3">Auditra</text>
+  <text x="92" y="64" font-size="12" fill="#9198a1" letter-spacing="0.4">PERSONAL FINANCE APP</text>
+  <text x="24" y="98" font-size="13.5" fill="#c9d1d9">Reads M-Pesa and bank messages to track spending,</text>
+  <text x="24" y="116" font-size="13.5" fill="#c9d1d9">budgets and savings, encrypted on your phone.</text>
+  <circle cx="380" cy="44" r="5" fill="#A97BFF"/>
+  <text x="372" y="48" font-size="12" fill="#9198a1" text-anchor="end">Kotlin · React</text>
+</svg>

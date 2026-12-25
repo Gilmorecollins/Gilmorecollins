@@ -39,6 +39,16 @@
       <img alt="Pulse: an Android accountability app built with Flutter" src="assets/card-pulse-light.svg?v=2" width="49%">
     </picture>
   </a>
+  <a href="https://github.com/Gilmorecollins/Auditra-releases/releases">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-auditra-dark.svg">
+      <img alt="Auditra: a private personal finance app for Android, built with Kotlin and React" src="assets/card-auditra-light.svg" width="49%">
+    </picture>
+  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-masomo-dark.svg">
+    <img alt="Masomo Welfare: an internal finance system built with TypeScript on Cloudflare Workers" src="assets/card-masomo-light.svg" width="49%">
+  </picture>
 </p>
 
 <br>

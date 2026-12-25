@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="140" viewBox="0 0 420 140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="419" height="139" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <defs><clipPath id="tile"><rect x="24" y="24" width="48" height="48" rx="12"/></clipPath></defs>
+  <g clip-path="url(#tile)">
+    <rect x="24" y="24" width="48" height="48" fill="#1a2954"/>
+    <g transform="translate(24 24) scale(1.5)">
+      <circle cx="16" cy="16" r="11.2" fill="#ffffff" stroke="#f5900e" stroke-width="2.4"/>
+      <path d="M11.8 19.6v-7.4l4.2 4.9 4.2-4.9v7.4" fill="none" stroke="#1a2954" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="24.5" y="24.5" width="47" height="47" rx="11.5" fill="none" stroke="#30363d"/>
+  <text x="92" y="44" font-size="18" font-weight="600" fill="#e6edf3">Masomo Welfare</text>
+  <text x="92" y="64" font-size="12" fill="#9198a1" letter-spacing="0.4">INTERNAL FINANCE SYSTEM</text>
+  <text x="24" y="98" font-size="13.5" fill="#c9d1d9">A double-entry ledger with bank reconciliation and</text>
+  <text x="24" y="116" font-size="13.5" fill="#c9d1d9">month-end reports, on Cloudflare Workers.</text>
+  <circle cx="380" cy="44" r="5" fill="#3178c6"/>
+  <text x="372" y="48" font-size="12" fill="#9198a1" text-anchor="end">TypeScript · Preact</text>
+</svg>
